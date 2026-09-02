@@ -168,12 +168,6 @@ The application will be running at `http://localhost:5173`.
 
 ---
 
-## 👨‍💻 Author
-
-**Karan Nayal**
-
----
-
 <div align="center">
   Made with ❤️ using React, Node.js, and AI.
 </div>
